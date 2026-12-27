@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>18岁快乐</title>
+  <style>
+    :root {
+      /* Material Design 3 - Light Tonal Palette */
+      --md-surface: #f7f9f5;
+      --md-surface-container: #ffffff;
+      --md-surface-container-low: #eef2ea;
+      --md-on-surface: #191c19;
+      --md-on-surface-variant: #424940;
+      --md-primary: #3b6939;
+      --md-on-primary: #ffffff;
+      --md-secondary-container: #d7e8cd;
+      --md-on-secondary-container: #111f0f;
+      --md-outline-variant: #c2c9bd;
+      --md-elevation-1: 0 1px 3px 1px rgba(0, 0, 0, 0.06), 0 1px 2px 0 rgba(0, 0, 0, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        /* Material Design 3 - Dark Tonal Palette */
+        --md-surface: #111411;
+        --md-surface-container: #1d211c;
+        --md-surface-container-low: #272c26;
+        --md-on-surface: #e1e3de;
+        --md-on-surface-variant: #c2c9bd;
+        --md-primary: #a1d39a;
+        --md-on-primary: #0a390f;
+        --md-secondary-container: #3d4b37;
+        --md-on-secondary-container: #d7e8cd;
+        --md-outline-variant: #424940;
+        --md-elevation-1: 0 1px 3px 1px rgba(0, 0, 0, 0.25), 0 1px 2px 0 rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: var(--md-surface);
+      color: var(--md-on-surface);
+      font-family: -apple-system, BlinkMacSystemFont, "Roboto", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .md-card {
+      width: 100%;
+      max-width: 440px;
+      background-color: var(--md-surface-container);
+      border-radius: 28px;
+      padding: 32px 28px 28px;
+      box-shadow: var(--md-elevation-1);
+      animation: fadeUp 0.5s cubic-bezier(0.2, 0, 0, 1) both;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .md-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: var(--md-secondary-container);
+      color: var(--md-on-secondary-container);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+
+    .md-chip-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--md-primary);
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 600;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+      color: var(--md-on-surface);
+      margin-bottom: 20px;
+    }
+
+    .md-body p {
+      font-size: 15.5px;
+      line-height: 1.8;
+      color: var(--md-on-surface-variant);
+      margin-bottom: 14px;
+    }
+
+    .md-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    .md-divider {
+      height: 1px;
+      background-color: var(--md-outline-variant);
+      opacity: 0.45;
+      margin: 24px 0 18px;
+    }
+
+    .md-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12.5px;
+      color: var(--md-on-surface-variant);
+      opacity: 0.85;
+    }
+
+    .md-badge {
+      background-color: var(--md-surface-container-low);
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 11px;
+      letter-spacing: 0.04em;
+    }
+
+    .md-button {
+      border: 0;
+      border-radius: 999px;
+      padding: 12px 18px;
+      background-color: var(--md-primary);
+      color: var(--md-on-primary);
+      font: inherit;
+      cursor: pointer;
+    }
+
+    .md-button:focus-visible {
+      outline: 2px solid var(--md-primary);
+      outline-offset: 3px;
+    }
+  </style>
+</head>
+<body>
+  <article class="md-card" id="birthday-page">
+    <div class="md-chip">
+      <span class="md-chip-dot"></span>
+      <span>FOR 18 · 2026</span>
+    </div>
+
+    <h1>哈，欢迎看到这里</h1>
+
+    <div class="md-body">
+      <p>平时看你老拿 PK4 拍东西，一直没配补光灯和支架，干脆顺手帮你凑了一套，省得用起来麻烦。硬壳包也是，老见你拎着那个送的便携袋，出门感觉不太顺手，装这个里刚好。</p>
+
+      <p>其实咱俩平时也没怎么聊过这些，但我记得你总在写作业，或者拿 PK4 拍点日常。想着这些你应该真用得上，不至于吃灰。</p>
+
+      <p>18 岁了，新的一岁，希望你过得自由点、开心点。多去拍点喜欢的风景，按自己的节奏来，累了就歇着，千万别学我老失眠。外面的世界啥样谁也说不好，总之照顾好自己。</p>
+
+      <p>生日快乐，万事顺意。</p>
+    </div>
+
+    <div class="md-divider"></div>
+
+    <div class="md-footer">
+      <span>愿一切顺利</span>
+      <span class="md-badge">SCANNED FROM PCB</span>
+    </div>
+  </article>
+
+  <article class="md-card" id="hidden-page" hidden>
+    <div class="md-chip">
+      <span class="md-chip-dot"></span>
+      <span>SECRET MENU</span>
+    </div>
+
+    <h1>你来早了</h1>
+    <div class="md-body">
+      <p>惊喜还没准备好，晚点再来看看吧。</p>
+    </div>
+    <div class="md-divider"></div>
+    <button class="md-button" id="back-button" type="button">返回祝福页</button>
+  </article>
+
+  <script>
+    const birthdayPage = document.getElementById("birthday-page");
+    const hiddenPage = document.getElementById("hidden-page");
+    const backButton = document.getElementById("back-button");
+    let blankClickCount = 0;
+    let resetTimer;
+
+    document.addEventListener("click", (event) => {
+      const target = event.target;
+      if (!(target instanceof Element)) {
+        return;
+      }
+      if (target.closest(".md-card, button, a, input, select, textarea")) {
+        return;
+      }
+      if (!hiddenPage.hidden) {
+        return;
+      }
+
+      blankClickCount += 1;
+      window.clearTimeout(resetTimer);
+      resetTimer = window.setTimeout(() => {
+        blankClickCount = 0;
+      }, 2000);
+
+      if (blankClickCount === 5) {
+        birthdayPage.hidden = true;
+        hiddenPage.hidden = false;
+        blankClickCount = 0;
+        window.clearTimeout(resetTimer);
+        backButton.focus();
+      }
+    });
+
+    backButton.addEventListener("click", () => {
+      hiddenPage.hidden = true;
+      birthdayPage.hidden = false;
+    });
+  </script>
+</body>
+</html>
