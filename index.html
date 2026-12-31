@@ -202,7 +202,7 @@
     const birthdayPage = document.getElementById("birthday-page");
     const hiddenPage = document.getElementById("hidden-page");
     const backButton = document.getElementById("back-button");
-    let blankClickCount = 0;
+    let pageClickCount = 0;
     let resetTimer;
 
     document.addEventListener("click", (event) => {
@@ -210,23 +210,23 @@
       if (!(target instanceof Element)) {
         return;
       }
-      if (target.closest(".md-card, button, a, input, select, textarea")) {
+      if (target.closest("button, a, input, select, textarea")) {
         return;
       }
       if (!hiddenPage.hidden) {
         return;
       }
 
-      blankClickCount += 1;
+      pageClickCount += 1;
       window.clearTimeout(resetTimer);
       resetTimer = window.setTimeout(() => {
-        blankClickCount = 0;
-      }, 2000);
+        pageClickCount = 0;
+      }, 3000);
 
-      if (blankClickCount === 5) {
+      if (pageClickCount === 3) {
         birthdayPage.hidden = true;
         hiddenPage.hidden = false;
-        blankClickCount = 0;
+        pageClickCount = 0;
         window.clearTimeout(resetTimer);
         backButton.focus();
       }
