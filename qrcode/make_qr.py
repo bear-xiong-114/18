@@ -10,7 +10,7 @@ import qrcode
 from qrcode.constants import ERROR_CORRECT_H, ERROR_CORRECT_Q
 from qrcode.image.svg import SvgPathImage
 
-URL = sys.argv[1] if len(sys.argv) > 1 else "https://bear-xiong-114.github.io/18/"
+URL = sys.argv[1] if len(sys.argv) > 1 else "https://bear-xiong-114.github.io/test/"
 OUT_DIR = Path(__file__).resolve().parent
 
 for name, ecc in (("Q", ERROR_CORRECT_Q), ("H", ERROR_CORRECT_H)):
